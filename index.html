@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W3Schools Online Web Tutorials</title>
+    <link rel="icon" href="https://www.w3schools.com/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google fonts family poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-------------------codegame-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Freckle+Face&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+
+        <div class="header-left">
+            <a href="#" class="menu-btn">
+                <div class=" w3school-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/W3Schools_logo.svg/1280px-W3Schools_logo.svg.png?_=20210601004220"
+                        alt="">
+                </div>
+            </a>
+            <div href="#Tutorials" class="menu-btn  " id="tutorial-btn">
+                Tutorials
+                <i class="fa-sharp fa-solid fa-caret-down"></i>
+            </div>
+            <div href="#References" class="menu-btn " id="reference-btn">
+                References
+                <i class="fa-sharp fa-solid fa-caret-down"></i>
+            </div>
+            <div href="#Exercises" class="menu-btn " id="exercise-btn">
+                Exercises
+                <i class="fa-sharp fa-solid fa-caret-down"></i>
+            </div>
+            <a href="https://www.w3schools.com/videos/index.php" class="menu-btn " id="video-btn">
+                videos
+            </a>
+
+        </div>
+
+        <!-- mobile view -->
+        <div class="menu-btn" id="menu-btn-mobile">
+            Menu
+            <i class="fa-sharp fa-solid fa-caret-down"></i>
+        </div>
+        <div class="header-right">
+            <div class="toggleLightDark btn">
+                <i class="fa-sharp-duotone fa-solid fa-circle-half-stroke"></i>
+            </div>
+            <div class="toggleTranslate btn">
+                <i class="fa-solid fa-earth-africa"></i>
+            </div>
+            <div class="toggle_search btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <a href="https://order.w3schools.com/plans" class="btn btn-link bg-black" id="upgrade-btn">
+                upgrade
+            </a>
+            <a href="https://campus.w3schools.com/collections/course-catalog?_gl=1*cpvb4s*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY1MjE2ODYkbzI1JGcxJHQxNzc2NTIzNzA0JGoxOCRsMCRoMA.."
+                class="btn btn-link bg-pink" id="getcertified">
+                getcertified
+            </a>
+            <a href="https://www.w3schools.com/#gsc.tab=0&gsc.q=freewebsite" class="btn btn-link bg-yellow"
+                id="freewebsite">
+                freewebsites
+            </a>
+            <a href="https://profile.w3schools.com/login" class="btn btn-link bg-green" id="login-btn">
+                login
+            </a>
+        </div>
+    </header>
+
+    <!--mobile menu bar-->
+    <div class="mobile-menu-container" id="mobile-menu-nav">
+        <div class="mobile-btn-close-btn">
+            <button id="mobile-nav-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul>
+            <div href="#tutorial-btn" class="menu-btn-mobile-menu " id="tutorial-menuLink-mobile">
+                Tutorials
+                <i class="fa-sharp fa-solid fa-caret-down"></i>
+
+                <div class="nested-navigation-container-content-mobile" id="tutorial-menu-mobile">
+                    <!-- <h1>Tutorials</h1>
+                    <h2>html css</h2>
+                    <a href="#">Learn html</a> -->
+
+                </div>
+
+            </div>
+            <div href="#reference-btn" class="menu-btn-mobile-menu" id="References-menuLink-mobile">
+                References
+                <i class="fa-sharp fa-solid fa-caret-down"></i>
+                <div class="nested-navigation-container-content-mobile" id="References-menu-mobile">
+                    <!-- <h1>Tutorials</h1>
+                    <h2>html css</h2>
+                    <a href="#">Learn html</a> -->
+
+                </div>
+            </div>
+            <div href="#exercise-btn" class="menu-btn-mobile-menu" id="Exercises-menuLink-mobile">
+                Exercises
+                <i class="fa-sharp fa-solid fa-caret-down"></i>
+                <div class="nested-navigation-container-content-mobile" id="Exercises-menu-mobile">
+                    <!-- <h1>Tutorials</h1>
+                    <h2>html css</h2>
+                    <a href="#">Learn html</a> -->
+
+                </div>
+            </div>
+            <a href="https://campus.w3schools.com/collections/course-catalog?_gl=1*cpvb4s*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY1MjE2ODYkbzI1JGcxJHQxNzc2NTIzNzA0JGoxOCRsMCRoMA.."
+                class="menu-btn-mobile-menu">Get Certified
+            </a>
+            <a href="https://order.w3schools.com/plans" class="menu-btn-mobile-menu">Upgrade
+
+            </a>
+            <a href="https://www.w3schools.com/spaces/index.php" class="menu-btn-mobile-menu">Spaces
+            </a>
+            <a href="https://www.w3schools.com/videos/index.php" class="menu-btn-mobile-menu">Videos
+            </a>
+            <a href="https://campus.w3schools.com/en-in/collections/all?srsltid=AfmBOoo7v2Rn1nDYzCrRj17ybUMUamJ31Dpo1Uh1jfLL9y17GBn3ESJc"
+                class="menu-btn-mobile-menu">Shop
+            </a>
+        </ul>
+    </div>
+
+    <!-- nested navigation bar -->
+    <div class="nested-navigation-container nested-navigation-hidden" id="nested-navigation-container-id">
+        <div class="nested-navigation-container-close-btn" id="nested-navigation-close-btn">
+            <button><i class="fa-solid fa-xmark" class="menu-btn"></i></button>
+        </div>
+        <div class="nested-navigation-container-content " id="nested-navigation-container-contentID">
+            <!--render the menu of all here-->
+
+        </div>
+    </div>
+    <!-------------------------------------------------------------------------------------------------->
+    <section class="section-heading">
+        <div class="section-container">
+            <h1>Learn to Code</h1>
+            <p>With the world's largest web developer site.</p>
+            <div class="section-heading-search">
+                <input type="text" placeholder="search our tutorials e.g. HTML" />
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <a href="https://www.w3schools.com/where_to_start.asp">Not Sure Where To Begin?</a>
+        </div>
+    </section>
+
+
+    <section class="section-html ">
+        <div class="section-left">
+
+            <h1>HTML</h1>
+            <P>The Language for building web pages</P>
+            <a href="https://www.w3schools.com/html/default.asp" class="bg-green">Learn HTML</a>
+            <a href="https://www.w3schools.com/videos/index.php" class="bg-yellow">Video Tutorial</a>
+            <a href="https://www.w3schools.com/tags/default.asp" class="bg-black">HTMLReference</a>
+            <a href="https://campus.w3schools.com/en-in/collections/certifications/products/html-certificate?_gl=1*7p4dtm*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY2MDI1NDgkbzI5JGcxJHQxNzc2NjAyNjYzJGo2MCRsMCRoMA.."
+                class="bg-pink">Get
+                certified</a>
+        </div>
+        <div class="section-right">
+            <div class="editor-container">
+                <h1>HTML Example:</h1>
+                <div class="editor" id="htmlCode">
+                </div>
+                <a href="https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default_default"
+                    class="editor-btn">Try it Yourself</a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="section-CSS ">
+        <div class="section-left">
+
+            <h1>CSS</h1>
+            <P>The Language for styling web pages</P>
+            <a href="https://www.w3schools.com/css/default.asp" class="bg-green">Learn CSS</a>
+            <a href="https://www.w3schools.com/cssref/index.php" class="bg-black">CSSReference</a>
+            <a href="https://campus.w3schools.com/en-in/collections/certifications/products/css-certificate?_gl=1*578i0a*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY3NjgxMDYkbzMyJGcxJHQxNzc2NzY4MjExJGo0NSRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw"
+                class="bg-pink">
+                Get certified</a>
+        </div>
+        <div class="section-right">
+            <div class="editor-container">
+                <h1>CSS Example:</h1>
+                <div class="editor" id="csscode">
+                </div>
+                <a href="https://www.w3schools.com/css/tryit.asp?filename=trycss_default" class="editor-btn">Try it
+                    Yourself</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section-javascript ">
+        <div style="justify-content: center;" class="section-left">
+
+            <h1 style="color: white; font-size: 60px;">Javascript</h1>
+            <P style="color: white;">The Language for programming web pages</P>
+            <a href="https://www.w3schools.com/js/default.asp" class="bg-green">Learn JavaScript</a>
+            <a href="https://www.w3schools.com/jsref/default.asp" class="bg-yellow">JavaScript Reference</a>
+            <a href="https://campus.w3schools.com/en-in/collections/certifications/products/javascript-certificate?_gl=1*1aqsrkz*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY3NjgxMDYkbzMyJGcxJHQxNzc2NzY5MjkwJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw"
+                class="bg-pink">
+                Get certified</a>
+        </div>
+        <div class="section-right">
+            <div class="editor-container">
+                <h1>Javascript Example:</h1>
+                <div class="editor" id="jscriptcode">
+                </div>
+                <a href="https://www.w3schools.com/js/tryit.asp?filename=tryjs_default" class="editor-btn">Try it
+                    Yourself</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section-Python  ">
+        <div class="section-left">
+
+            <h1>Python </h1>
+            <P>The Language for styling web pages</P>
+            <a href="https://www.w3schools.com/python/default.asp" class="bg-green">Learn Python</a>
+            <a href="https://www.w3schools.com/python/python_reference.asp" class="bg-black">PythonReference</a>
+            <a href="https://campus.w3schools.com/en-in/collections/certifications/products/python-certificate?_gl=1*1bbzb2j*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY3NzE2MDMkbzMzJGcxJHQxNzc2NzcxNjgyJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw"
+                class="bg-pink">
+                Get certified</a>
+        </div>
+        <div class="section-right">
+            <div class="editor-container">
+                <h1>Python Example:</h1>
+                <div class="editor" id="Pythoncode">
+                </div>
+                <a href="https://www.w3schools.com/python/trypython.asp?filename=demo_indentation"
+                    class="editor-btn">Try it Yourself</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section-SQL">
+        <div class="section-left">
+
+            <h1>SQL </h1>
+            <P>A language for accessing databases</P>
+            <a href="https://www.w3schools.com/sql/default.asp" class="bg-green">Learn SQL</a>
+            <a href="https://www.w3schools.com/sql/sql_ref_keywords.asp" class="bg-black">SQLReference</a>
+            <a href="https://campus.w3schools.com/en-in/collections/certifications/products/python-certificate?_gl=1*1bbzb2j*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY3NzE2MDMkbzMzJGcxJHQxNzc2NzcxNjgyJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw"
+                class="bg-pink">
+                Get certified</a>
+        </div>
+        <div class="section-right">
+            <div class="editor-container">
+                <h1>SQL Example:</h1>
+                <div class="editor" id="SQLcode">
+                </div>
+                <a href="https://campus.w3schools.com/en-in/collections/certifications/products/sql-certificate?_gl=1*ts5ce3*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzY3NzU3NDMkbzM0JGcxJHQxNzc2Nzc2Nzk2JGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw"
+                    class="editor-btn">Try it Yourself</a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!------------------------------------------------>
+    <section class="courses-cart-cantainer">
+        <div class="course-bigcard">
+            <div class="bspinki">
+                <h2>PHP</h2>
+                <p>A web server programming language</p>
+                <a href="https://www.w3schools.com/php/default.asp">
+                    <button class="bg-black btn">Learn PHP</button>
+                </a>
+            </div>
+            <div class="bg-yellow">
+                <h2>jQuery</h2>
+                <p>A JS library for developing web pages</p>
+                <a href="https://www.w3schools.com/jquery/default.asp">
+                    <button class="bg-black btn">LearnjQuery</button>
+                </a>
+            </div>
+            <div class="bsneowhite">
+                <h2>Java</h2>
+                <p>A programming language</p>
+                <a href="https://www.w3schools.com/java/default.asp">
+                    <button class="bg-black btn">Learn Java</button>
+                </a>
+            </div>
+
+            <div class="bg-blue">
+                <h2>C++</h2>
+                <p>A programming language</p>
+                <a href="https://www.w3schools.com/cpp/default.asp">
+                    <button class="bg-black btn">Learn C++</button>
+                </a>
+            </div>
+            <div class="bsbliudark">
+                <h2>W3.CSS</h2>
+                <p>A CSS framework for faster and better responsive web pages</p>
+                <a href="https://www.w3schools.com/w3css/default.asp">
+                    <button class="bg-black btn">Learn W3.CSS</button>
+                </a>
+            </div>
+            <div class="bsgray2">
+                <h2>Bootstrap</h2>
+                <p>A CSS framework for designing better web pages</p>
+                <a href="https://www.w3schools.com/bootstrap/bootstrap_ver.asp">
+                    <button class="bg-black btn">Learn Bootstrap</button>
+                </a>
+            </div>
+        </div>
+        <div class="coures-middlecard">
+
+            <a href="https://www.w3schools.com/c/index.php" class="bspinki">
+                <h2>C</h2>
+            </a>
+            <a href="https://www.w3schools.com/cs/index.php" class="bg-yellow">
+                <h2>C#</h2>
+            </a>
+        </div>
+        <div class="coursesmallcart">
+            <a class="bsR" href="https://www.w3schools.com/r/default.asp">R</a>
+            <a class="bg-blue" href="https://www.w3schools.com/kotlin/index.php">Kotlin</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/nodejs/default.asp">Node.js</a>
+            <a class="bg-pink" href="https://www.w3schools.com/react/default.asp">React</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/js/js_json.asp">JSON</a>
+
+            <a class="bsR" href="https://www.w3schools.com/vue/index.php">Vue</a>
+            <a class="bg-blue" href="https://www.w3schools.com/mysql/default.asp">My SQL</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/xml/default.asp">XML</a>
+            <a class="bg-pink" href="https://www.w3schools.com/sass/default.asp">Saas</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/icons/default.asp">Icons</a>
+
+            <a class="bsR" href="https://www.w3schools.com/css/css_rwd_intro.asp">RWS</a>
+            <a class="bg-blue" href="https://www.w3schools.com/graphics/default.asp">Graphics</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/graphics/svg_intro.asp">SVG</a>
+            <a class="bg-pink" href="https://www.w3schools.com/graphics/canvas_intro.asp">Canvas</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/nodejs/nodejs_raspberrypi.asp">Raspberry pi</a>
+
+            <a class="bsR" href="https://www.w3schools.com/cybersecurity/index.php">Cyber Security</a>
+            <a class="bg-blue" href="https://www.w3schools.com/colors/default.asp">Colors</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/git/default.asp">Git</a>
+            <a class="bg-pink" " href=" https://www.w3schools.com/python/matplotlib_intro.asp">Matplotlib</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/python/numpy/default.asp">Numpy</a>
+
+            <a class="bsR" href="https://www.w3schools.com/python/pandas/default.asp">Pandas</a>
+            <a class="bg-blue" href="https://www.w3schools.com/python/scipy/index.php">scipy</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/asp/default.asp">ASP</a>
+            <a class="bg-pink" href="https://www.w3schools.com/angularjs/default.asp">AngularJS</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/appml/default.asp">AppML</a>
+
+            <a class="bsR" href="https://www.w3schools.com/go/index.php">Go</a>
+            <a class="bg-blue" href="https://www.w3schools.com/typescript/index.php">TypeScript</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/django/index.php">Django</a>
+            <a class="bg-pink" href="https://www.w3schools.com/mongodb/index.php">MangoDB</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/statistics/index.php">Statistics</a>
+
+            <a class="bsR" href="https://www.w3schools.com/datascience/default.asp">Data Science</a>
+            <a class="bg-blue" href="https://www.w3schools.com/postgresql/index.php">PostgreSQL</a>
+            <a class="bsbliudark" href="https://www.w3schools.com/howto/default.asp">How TO</a>
+            <a class="bg-pink" href="https://www.w3schools.com/rust/index.php">Rust</a>
+            <a class="bg-yellow" href="https://www.w3schools.com/spaces/index.php">Spaces</a>
+            <a class="bsR" href="https://www.w3schools.com/typingspeed/default.asp">Typing Speed</a>
+
+        </div>
+
+        <div class="coures-middlecard course-middlecart-padding">
+
+            <a class="bsbliudark" href="https://www.w3schools.com/excel/index.php" class="bspinki">
+                <h2>Excel</h2>
+            </a>
+            <a class="bg-yellow" href="https://www.w3schools.com/dsa/index.php" class="bg-yellow">
+                <h2>DAS - Data Stractures And Algoritham</h2>
+            </a>
+            <a class="bg-pink " href="https://www.w3schools.com/python/python_ml_getting_started.asp" class="bg-yellow">
+                <h2>Machine Learning</h2>
+            </a>
+            <a class="bsR" href="https://www.w3schools.com/ai/default.asp" class="bg-yellow">
+                <h2>Artifical Intelligence</h2>
+            </a>
+            <a class="bg-blue" href="https://www.w3schools.com/programming/index.php" class="bg-yellow">
+                <h2>Introduction to Programing</h2>
+            </a>
+            <a class="bsbliudark" href="https://www.w3schools.com/bash/index.php" class="bg-yellow">
+                <h2>Bush</h2>
+            </a>
+            <a class="bg-yellow" href="https://www.w3schools.com/swift/default.asp" class="bg-yellow">
+                <h2>Swift</h2>
+            </a>
+            <a class="bg-pink " href="https://www.w3schools.com/angular/default.asp" class="bg-yellow">
+                <h2>Angular</h2>
+            </a>
+        </div>
+
+        <!-----------------------------------code-Editor------------------------->
+        <div class="codeeditor-part">
+            <h1>Code Editor</h1>
+            <p>With our online code editor, you can edit code and view the result in your browser</p>
+            <div class="codeeditor-part-container">
+                <div class="codeeditor-part-container-top">
+                    <div class="codeeditor-part-left">
+                        <div style="background-color: red;" class="codeeditor-dot"></div>
+                        <div style="background-color: yellow;" class="codeeditor-dot"></div>
+                        <div style="background-color: green;" class="codeeditor-dot"></div>
+                    </div>
+                    <div class="codeeditor-part-right">
+                        www.w3schools.com/tryit/
+                    </div>
+                </div>
+                <div class="codeeditor-condition">
+                    <div class="active" id="codeeditor-frontend">Frontend</div>
+                    <div class="" id="codeeditor-backend">Backend</div>
+                </div>
+                <img src="https://www.w3schools.com/codeeditor.gif" id="animationcodeeditorpart" />
+            </div>
+            <div class="codeeditorbtn-container">
+                <a class="bg-green btn btn-codeEditor-down"
+                    href="https://www.w3schools.com/tryit/tryit.asp?filename=tryhtml_hello">
+                    Try Front Editor (HTML/CSS/JS)</a>
+                <a class="bg-yellow btn btn-codeEditor-down"
+                    href="https://www.w3schools.com/tryit/trycompiler.asp?filename=demo_python">
+                    Try Backend Editor (Python/PHP/Java/C...)</a>
+            </div>
+        </div>
+
+        <!------W3Schools Spaces----------------------->
+        <div class="w3schools-spaces-container">
+            <h1>W3Schools Spaces</h1>
+            <h3>If you want to create your own website, check out <a href="https://www.w3schools.com/spaces/index.php">
+                    W3Schools Spaces.</a></h3>
+            <p>No installation required - just open your browser and start coding:</p>
+            <img src="https://www.w3schools.com/spaces/dynamicspaces.gif" class="w3school-spaces-image" />
+
+        </div>
+        <a href="https://www.w3schools.com/spaces/index.php" class="w3school-sp-btn">
+            Learn More
+        </a>
+    </section>
+    <!----------------Become a Plus User------------->
+    <section class="bg-black1 becomepluse">
+        <div class="becomeaplus-container">
+            <h1>Become a Plus User</h1>
+            <p class="pinkcolur">And unlock powerful features:</p>
+            <div class="becomeFeature_list">
+                <div class="becomeFeature_item">
+                    <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                    <p>CheckmarkBrowse W3Schools without ads</p>
+                </div>
+                <div class="becomeFeature_item">
+                    <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                    <p>Build and host Websites</p>
+                </div>
+                <div class="becomeFeature_item">
+                    <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                    <p>Unlimited challenges</p>
+                </div>
+                <div class="becomeFeature_item">
+                    <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                    <p>Unlimited practice tests</p>
+                </div>
+                <div class="becomeFeature_item">
+                    <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                    <p>Get extra credits</p>
+                </div>
+                <div class="becomeFeature_item">
+                    <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                    <p>Priority support</p>
+                </div>
+            </div>
+            <button class="bg-green btn"><a
+                    href="https://order.w3schools.com/plans?_gl=1*1317wq7*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcwNDYxNTAkbzUyJGcwJHQxNzc3MDQ2MTUwJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">Learn
+                    More</a></button>
+        </div>
+    </section>
+    <!------colorsection-->
+    <div class="colorsection">
+        <div class="colorsection-container">
+            <h1>Color Picker</h1>
+            <p>W3Schools' famous color picker:</p>
+            <a href="https://www.w3schools.com/colors/colors_picker.asp">
+                <img src="https://www.w3schools.com/images/colorpicker.webp">
+            </a>
+        </div>
+    </div>
+    <!--------------------------------------------codeGame---------------------->
+    <section class="codegame-container colorsection ">
+        <h1>Code Game</h1>
+        <p>Help the Lynx collect pine cones!</p>
+        <a href="https://www.w3schools.com/codegame/index.html">
+            <img src="https://www.w3schools.com/images/w3lynx_200.png">
+        </a>
+        <div class="codegame-btn">
+            <button><a href="https://www.w3schools.com/codegame/index.html">Play Game</a></button>
+        </div>
+    </section>
+
+    <!-------------------Exercises and Quizzes------------>
+    <div class="section-exercise">
+        <div class="section-exercise-container">
+            <h1>Exercises and Quizzes</h1>
+            <p>Test your skills!</p>
+            <div class="section-exercise-quiz">
+                <a href="https://www.w3schools.com/exercises/index.php" class="bg-green">Exercises</a>
+                <a href="https://www.w3schools.com/quiztest/default.asp" class="bg-yellow">Quizzes</a>
+            </div>
+        </div>
+    </div>
+    <!------------------------webtemplates------------------>
+    <div class="webtemplate">
+        <div class="webtemplate-container">
+            <h1>Web Templates</h1>
+            <p>Browse our selection of free responsive HTML Templates</p>
+            <a href="https://www.w3schools.com/w3css/w3css_templates.asp">
+                <img src="https://www.w3schools.com/w3css_templates.webp" />
+            </a>
+            <br><br>
+            <a href="https://www.w3schools.com/w3css/w3css_templates.asp" class="webtemplate-link bg-black1">Browse
+                Templates</a>
+        </div>
+    </div>
+    <!-----------kick start---------->
+    <section class="kickstart-section">
+        <div class="kickstart-conainer">
+            <h1>Kickstart your career</h1>
+            <h1>Get certified by completing a course</h1>
+            <a class="bg-green"
+                href="https://campus.w3schools.com/collections/course-catalog?_gl=1*w8xv09*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcxMzE1MTEkbzU3JGcwJHQxNzc3MTMxNjQwJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                Get Start
+            </a>
+        </div>
+        <div class="kickstart-logo">
+            <div class="kickstartline">
+                <svg id="w3_cert_arrow_default" viewBox="0 0 170 143" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M9.7747 42.7064C9.7747 42.7064 19.5575 77.2951 44.4558 84.8113C62.0225 90.1142 81.0061 80.1196 77.791 68.3309C76.0904 62.0955 69.0574 62.4735 65.5106 65.8444C59.1003 71.9368 67.8591 89.7423 77.9205 96.1324C112.816 118.295 161.943 84.5867 161.943 84.5867"
+                        stroke="white" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M159.804 93.8429L162.704 84.4917L152.715 80.8293" stroke="white" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+            </div>
+
+            <svg id="w3_cert_badge_default" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+                <defs>
+                    <style>
+                        .cls-1 {
+                            fill: #04aa6b;
+                        }
+
+                        .cls-2 {
+                            font-size: 23px;
+                        }
+
+                        .cls-2,
+                        .cls-3,
+                        .cls-4 {
+                            fill: #fff;
+                        }
+
+                        .cls-2,
+                        .cls-3 {
+                            font-family: RobotoMono-Medium, Roboto Mono;
+                            font-weight: 500;
+                        }
+
+                        .cls-3 {
+                            font-size: 20.08px;
+                        }
+                    </style>
+                </defs>
+                <circle class="cls-1" cx="150" cy="150" r="146.47" transform="translate(-62.13 150) rotate(-45)">
+                </circle><text class="cls-2" transform="translate(93.54 63.89) rotate(-29.5)">w</text><text
+                    class="cls-2" transform="translate(107.13 56.35) rotate(-20.8)">3</text><text class="cls-2"
+                    transform="matrix(0.98, -0.21, 0.21, 0.98, 121.68, 50.97)">s</text><text class="cls-2"
+                    transform="translate(136.89 47.84) rotate(-3.47)">c</text><text class="cls-2"
+                    transform="translate(152.39 47.03) rotate(5.12)">h</text><text class="cls-2"
+                    transform="translate(167.85 48.54) rotate(13.72)">o</text><text class="cls-2"
+                    transform="translate(182.89 52.35) rotate(22.34)">o</text><text class="cls-2"
+                    transform="matrix(0.86, 0.52, -0.52, 0.86, 197.18, 58.36)">l</text><text class="cls-2"
+                    transform="matrix(0.77, 0.64, -0.64, 0.77, 210.4, 66.46)">s</text><text class="cls-3"
+                    transform="translate(35.51 186.66) rotate(69.37)"> </text><text class="cls-3"
+                    transform="matrix(0.47, 0.88, -0.88, 0.47, 41.27, 201.28)">C</text><text class="cls-3"
+                    transform="matrix(0.58, 0.81, -0.81, 0.58, 48.91, 215.03)">E</text><text class="cls-3"
+                    transform="matrix(0.67, 0.74, -0.74, 0.67, 58.13, 227.36)">R</text><text class="cls-3"
+                    transform="translate(69.16 238.92) rotate(39.44)">T</text><text class="cls-3"
+                    transform="matrix(0.85, 0.53, -0.53, 0.85, 81.47, 248.73)">I</text><text class="cls-3"
+                    transform="translate(94.94 256.83) rotate(24.36)">F</text><text class="cls-3"
+                    transform="translate(109.34 263.09) rotate(16.83)">I</text><text class="cls-3"
+                    transform="translate(124.46 267.41) rotate(9.34)">E</text><text class="cls-3"
+                    transform="translate(139.99 269.73) rotate(1.88)">D</text><text class="cls-3"
+                    transform="translate(155.7 270.01) rotate(-5.58)"> </text><text class="cls-3"
+                    transform="translate(171.32 268.24) rotate(-13.06)"> </text><text class="cls-2"
+                    transform="translate(187.55 266.81) rotate(-21.04)">.</text><text class="cls-3"
+                    transform="translate(203.27 257.7) rotate(-29.24)"> </text><text class="cls-3"
+                    transform="translate(216.84 249.83) rotate(-36.75)"> </text><text class="cls-3"
+                    transform="translate(229.26 240.26) rotate(-44.15)">2</text><text class="cls-3"
+                    transform="translate(240.39 229.13) rotate(-51.62)">0</text><text class="cls-3"
+                    transform="translate(249.97 216.63) rotate(-59.17)">2</text><text class="cls-3"
+                    transform="matrix(0.4, -0.92, 0.92, 0.4, 257.81, 203.04)">6</text>
+                <path class="cls-4"
+                    d="M196.64,136.31s3.53,3.8,8.5,3.8c3.9,0,6.75-2.37,6.75-5.59,0-4-3.64-5.81-8-5.81h-2.59l-1.53-3.48,6.86-8.13a34.07,34.07,0,0,1,2.7-2.85s-1.11,0-3.33,0H194.79v-5.86H217.7v4.28l-9.19,10.61c5.18.74,10.24,4.43,10.24,10.92s-4.85,12.3-13.19,12.3a17.36,17.36,0,0,1-12.41-5Z">
+                </path>
+                <path class="cls-4"
+                    d="M152,144.24l30.24,53.86,14.94-26.61L168.6,120.63H135.36l-13.78,24.53-13.77-24.53H77.93l43.5,77.46.15-.28.16.28Z">
+                </path>
+            </svg>
+
+    </section>
+
+    <!--------how to section-------------------->
+    <section class="howtosection">
+        <div class="howtosection-container">
+            <h1>How To Section</h1>
+            <p>Code snippets for HTML, CSS and JavaScript</p>
+            <p>For example, how to create a slideshow:</p>
+            <div class="codeeditor-part-container">
+                <div class="codeeditor-part-container-top">
+                    <div class="codeeditor-part-left">
+                        <div style="background-color: red;" class="codeeditor-dot"></div>
+                        <div style="background-color: yellow;" class="codeeditor-dot"></div>
+                        <div style="background-color: green;" class="codeeditor-dot"></div>
+                    </div>
+                    <div class="codeeditor-part-right">
+                        www.w3schools.com/howto/
+                    </div>
+                </div>
+                <div class="howtosection_imageslider">
+                    <div class="howtosection_button">
+                        <button id="ImageSlidePreve"><i class="fa-solid fa-angle-left"></i></button>
+                        <button id="ImageSlideNext"><i class="fa-solid fa-angle-right"></i></button>
+                    </div>
+                    <div class="howtosection-list">
+                        <div class="howtosection_item">
+                            <p>1/3</p>
+                            <img src="https://www.w3schools.com/howto/img_nature_wide.jpg" />
+                            <p>Caption Text</p>
+                        </div>
+                        <div class="howtosection_item">
+                            <p>2/3</p>
+                            <img src="https://www.w3schools.com/howto/img_snow_wide.jpg" />
+                            <p>Caption Two</p>
+                        </div>
+                        <div class="howtosection_item">
+                            <p>3/3</p>
+                            <img src="https://www.w3schools.com/howto/img_mountains_wide.jpg" />
+                            <p>Caption Three</p>
+                        </div>
+                    </div>
+                    <div class="howtosection_active_image">
+                        <div class="ImageSliderActive" id="imageslideActive1"></div>
+                        <div class="ImageSliderActive" id="imageslideActive2"></div>
+                        <div class="ImageSliderActive" id="imageslideActive3"></div>
+                    </div>
+                </div>
+                <div>
+
+                </div>
+            </div>
+            <div class="howto_bottom">
+                <div class="verticalBox"></div>
+
+                <a href="https://www.w3schools.com/howto/default.asp" class="howto-btn">
+                    Learn How To
+                </a>
+            </div>
+    </section>
+
+    <!-----------last part------------------>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="#">
+                    <span class="logo-subtext">
+                        <p>My W3School</p>
+                    </span>
+                </a>
+            </div>
+
+            <nav class="nav-links">
+                <ul>
+                    <li><a
+                            href="https://order.w3schools.com/plans?_gl=1*1vrc4ie*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3Mjc3MTgwJGo1OCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            PLUS</a></li>
+                    <li><a href="https://www.w3schools.com/spaces/index.php">
+                            SPACES</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications?_gl=1*1tebtrt*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3Mjc4NjY1JGo1OSRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            GET CERTIFIED</a></li>
+                    <li><a href="#">
+                            BOOTCAMPS</a></li>
+                    <li><a href="#">
+                            CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Top Tutorials</h3>
+                <ul>
+                    <li><a href="https://www.w3schools.com/html/default.asp">HTML Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/css/default.asp">CSS Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/js/default.asp">JavaScript Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/howto/default.asp">How To Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/sql/default.asp">SQL Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/python/default.asp">Python Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/w3css/default.asp">W3.CSS Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/bootstrap/bootstrap_ver.asp">Bootstrap Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/php/default.asp">PHP Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/java/default.asp">Java Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/cpp/default.asp">C++ Tutorial</a></li>
+                    <li><a href="https://www.w3schools.com/jquery/default.asp">jQuery Tutoria</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Top References</h3>
+                <ul>
+                    <li><a href="https://www.w3schools.com/tags/default.asp">HTML Reference</a></li>
+                    <li><a href="https://www.w3schools.com/cssref/index.php">CSS Reference</a></li>
+                    <li><a href="https://www.w3schools.com/jsref/default.asp">JavaScript Reference</a></li>
+                    <li><a href="https://www.w3schools.com/sql/sql_ref_keywords.asp">SQL Reference</a></li>
+                    <li><a href="https://www.w3schools.com/python/python_reference.asp">Python Reference</a></li>
+                    <li><a href="https://www.w3schools.com/w3css/w3css_references.asp">W3.CSS Reference</a></li>
+                    <li><a href="https://www.w3schools.com/bootstrap/bootstrap_ref_all_classes.asp">Bootstrap
+                            Reference</a></li>
+                    <li><a href="https://www.w3schools.com/php/php_ref_overview.asp">PHP Reference</a></li>
+                    <li><a href="https://www.w3schools.com/colors/colors_names.asp">HTML Colors</a></li>
+                    <li><a href="https://www.w3schools.com/java/java_ref_keywords.asp">Java Reference</a></li>
+                    <li><a href="https://www.w3schools.com/angularjs/angularjs_ref_directives.asp">AngularJS
+                            Reference</a></li>
+                    <li><a href="https://www.w3schools.com/jquery/jquery_ref_overview.asp">jQuery Reference
+
+                        </a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Top Examples</h3>
+                <ul>
+                    <li><a href="https://www.w3schools.com/html/html_examples.asp">HTML Examples</a></li>
+                    <li><a href="https://www.w3schools.com/css/css_examples.asp">CSS Examples</a></li>
+                    <li><a href="https://www.w3schools.com/js/js_examples.asp">JavaScript Examples</a></li>
+                    <li><a href="https://www.w3schools.com/howto/default.asp">How To Examples</a></li>
+                    <li><a href="https://www.w3schools.com/sql/sql_examples.asp">SQL Examples</a></li>
+                    <li><a href="https://www.w3schools.com/python/python_examples.asp">Python Example</a></li>
+                    <li><a href="https://www.w3schools.com/w3css/w3css_examples.asp">W3.CSS Examples</a></li>
+                    <li><a href="https://www.w3schools.com/bootstrap/bootstrap_examples.asp">Bootstrap Examples</a></li>
+                    <li><a href="https://www.w3schools.com/php/php_examples.asp">PHP Examples</a></li>
+                    <li><a href="https://www.w3schools.com/java/java_examples.asp">Java Examples</a></li>
+                    <li><a href="https://www.w3schools.com/xml/xml_examples.asp">XML Examples</a></li>
+                    <li><a href="https://www.w3schools.com/jquery/jquery_examples.asp">jQuery Examples</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Get Certified</h3>
+                <ul>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/html-certificate?_gl=1*shchgv*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxMzUxJGo1OSRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            HTML Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/css-certificate?_gl=1*1xkcb4u*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNTQwJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            CSS Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/javascript-certificate?_gl=1*1cwsynk*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNTcyJGoyOCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            JavaScript Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/front-end-certificate?_gl=1*1gmzyqx*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNjA3JGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            Front End Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/sql-certificate?_gl=1*1jxcocf*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNjI2JGo0MSRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            SQL Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/python-certificate?_gl=1*1apk375*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNjUzJGoxNCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            Python Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/php-certificate?_gl=1*twyesj*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNjcyJGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            PHP Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/jquery-certificate?_gl=1*195zu0i*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNjk3JGozNSRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            JQuery Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/java-certificate?_gl=1*1jo6gme*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNzE1JGoxNyRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            Java Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/c-certificate?_gl=1*19dywun*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNzU5JGo2MCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            C++ Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/c-certificate-1?_gl=1*1xtt86c*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNzc2JGo0MyRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            C# Certificate</a></li>
+                    <li><a
+                            href="https://campus.w3schools.com/en-in/collections/certifications/products/xml-certificate?_gl=1*1crghze*_ga*OTEzNTc0MzU1LjE3NTQyOTY1NTg.*_ga_9YNMTB56NB*czE3NzcyNzU4OTIkbzY0JGcxJHQxNzc3MjgxNzkxJGoyOCRsMCRoMA..*_gcl_au*MTkwNjE0ODAwOS4xNzc2MTYzNTIw">
+                            XML Certificate</a></li>
+
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="https://www.youtube.com/@w3schools">
+                    <i class="fab fa-youtube"></i></a>
+                <a href="https://www.linkedin.com/company/w3schools.com/">
+                    <i class="fab fa-linkedin"></i></a>
+                <a href="https://discord.com/invite/w3schools">
+                    <i class="fab fa-discord"></i></a>
+                <a href="https://www.facebook.com/w3schoolscom/">
+                    <i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/w3schools.com_official/">
+                    <i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://www.w3schools.com/forum/index.php">FORUM</a> | <a
+                    href="https://www.w3schools.com/about/default.asp">ABOUT</a> | <a
+                    href="https://www.w3schools.com/academy/index.php">ACADEMY</a>
+            </div>
+            <p>     FORUM ABOUT ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our <a class ="footer-column"  href ="https://www.w3schools.com/about/about_copyright.asp">terms of use </a>, cookies and <a class ="footer-column" href ="https://www.w3schools.com/about/about_privacy.asp"> privacy policy.</a></p>
+            <p> <a class ="footer-column"  href ="https://www.w3schools.com/about/about_copyright.asp">Copyright 1999-2026 </a> by Refsnes Data. All Rights Reserved. <a class ="footer-column"  href ="https://www.w3schools.com/w3css/default.asp">W3Schools is Powered by W3.CSS.</a></p>
+        </div>
+    </footer>
+
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
